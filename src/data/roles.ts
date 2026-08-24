@@ -19,13 +19,25 @@ export const roles: Role[] = [
             'React',
             'Next.js',
             'Node.js',
+            'TypeScript',
+            'C#',
             'Express',
             'PostgreSQL',
             'MongoDB',
+            'Convex',
             'REST APIs',
+            'GraphQL',
             'Vercel',
-            'OAuth / SSO'
+            'Render',
+            'AWS',
+            'Docker',
+            'Git',
         ],
+        icon: '🥞',
+        color: '#c026d3',
+        glowColor: 'rgba(192, 38, 211, 0.4)',
+        projectCount: 3,
+        skillCount: '16+',
         animation: 'pancakes'
     },
     {
@@ -50,8 +62,16 @@ export const roles: Role[] = [
             'Next.js',
             'Angular',
             'Tailwind CSS',
-            'SCSS'
+            'SCSS',
+            'REST APIs',
+            'GSAP',
+            'Motion'
         ],
+        icon: '</>',
+        color: '#818cf8',
+        glowColor: 'rgba(129, 140, 248, 0.4)',
+        projectCount: 3,
+        skillCount: '12+',
         animation: 'code'
     },
     {
@@ -70,12 +90,22 @@ export const roles: Role[] = [
         skills: [
             'Figma',
             'Adobe XD',
+            'Framer',
             'Wireframing',
             'Prototyping',
+            'Mockups',
+            'User Flows',
             'Design Systems',
+            'Visual Design',
+            'Accessibility',
             'Responsive Design',
             'User Research',
         ],
+        icon: '🎨',
+        color: '#f59e0b',
+        glowColor: 'rgba(245, 158, 11, 0.4)',
+        projectCount: 3,
+        skillCount: '12+',
         animation: 'paint'
     },
     {
@@ -97,9 +127,17 @@ export const roles: Role[] = [
             'Adobe Photoshop',
             'Adobe Illustrator',
             'Typography',
+            'Color Theory',
             'Brand Design',
-            'Visual Design',
+            'Composition',
+            'Visual Identity',
+            'Digital Grahics'
         ],
+        icon: '✦',
+        color: '#f472b6',
+        glowColor: 'rgba(244, 114, 182, 0.4)',
+        projectCount: 3,
+        skillCount: '10+',
         animation: 'graphics'
     },
 ]
