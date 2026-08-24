@@ -101,7 +101,7 @@ export default function Hero() {
             </div>
             {/* Scroll Indicator */}
             <motion.a
-                href="/roles"
+                href="/#roles"
                 animate={reduceMotion ? undefined : { y: [0, 7, 0] }}
                 transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut'}}
                 className="absolute bottom-8 left-1/2 z-20 hidden -translate-x-1/2 flex-col items-center gap-2 text-white/25 lg:flex">

@@ -15,6 +15,11 @@ export interface Role {
     description: string;
     responsibilities: string[];
     skills: string[];
+    icon: string;
+    color: string;
+    glowColor: string;
+    projectCount: number;
+    skillCount: string;
     animation: RoleAnimation;
 }
 

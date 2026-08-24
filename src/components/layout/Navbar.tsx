@@ -7,23 +7,23 @@ import Link from "next/link";
 const links = [
     {
         label: 'Home',
-        href: '/'
+        href: '#home'
     },
     {
         label: 'Roles',
-        href: '/roles'
+        href: '#roles'
     },
     {
         label: 'Skills',
-        href: '/skills'
+        href: '#skills'
     },
     {
         label: 'About',
-        href: '/about'
+        href: '#about'
     },
     {
         label: 'Contact',
-        href: '/contact'
+        href: '#contact'
     },
 ];
 
@@ -52,7 +52,7 @@ export default function Navbar() {
         <header className={`fixed left-0 top-0 z-50 w-full transition-all duration-500 ${scrolled ? 'border-b border-white/5 bg-[#06050f]/85 backdrop-blur-xl' : 'bg-transparent'}`}>
             <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
                 {/* Brand */}
-                <Link href='/' className="group flex items-center gap-2" onClick={closeMenu}>
+                <Link href='#home' className="group flex items-center gap-2" onClick={closeMenu}>
                     <span className="bg-linear-to-br from-white via-purple-200 to-fuchsia-500 bg-clip-text font-(family-name:--font-display) text-xl font-black tracking-tight text-transparent">
                         AH
                     </span>
@@ -67,7 +67,7 @@ export default function Navbar() {
                             {link.label}
                         </Link>
                     ))}
-                    <Link href='/contact' 
+                    <Link href='#contact' 
                         className="rounded-full bg-linear-to-r from-fuchsia-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_25px_rgba(192,38,211,0.25)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_35px_rgba(192,38,211,0.5)]">
                         Let&apos;s Talk
                     </Link>
@@ -93,7 +93,7 @@ export default function Navbar() {
                             {link.label}
                         </Link>
                     ))}
-                    <Link href='/contact' onClick={closeMenu} className="mt-2 rounded-xl bg-linear-to-r from-fuchsia-600 to-violet-600 px-4 py-3 text-center text-sm font-semibold text-white">
+                    <Link href='#contact' onClick={closeMenu} className="mt-2 rounded-xl bg-linear-to-r from-fuchsia-600 to-violet-600 px-4 py-3 text-center text-sm font-semibold text-white">
                         Let&apos;s Talk
                     </Link>
                 </div>
