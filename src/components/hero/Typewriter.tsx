@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const TITLES = ['Frontend Developer', 'Full-Stack Developer', 'UI/UX Designer', 'Graphic Designer'];
+const TITLES = ['Frontend Developer', 'Full-Stack Developer', 'Mobile Frontend Developer', 'UI/UX Designer', 'Graphic Designer'];
 
 export default function Typewriter() {
     const [titleIndex, setTitleIndex] = useState(0);

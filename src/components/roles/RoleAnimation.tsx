@@ -3,6 +3,7 @@ import CodeAnimation from "./animations/CodeAnimation";
 import GraphicsAnimation from "./animations/GraphicsAnimation";
 import PaintAnimation from "./animations/PaintAnimation";
 import PancakeAnimation from "./animations/PancakeAnimation";
+import MobileAnimation from "./animations/MobileAnimation";
 
 interface RoleAnimationProps {
     type: RoleAnimationType;
@@ -19,6 +20,10 @@ export default function RoleAnimation({ type, active, color }: RoleAnimationProp
         case 'code':
             return (
                 <CodeAnimation active={active} color={color} />
+            );
+        case 'mobile':
+            return (
+                <MobileAnimation active={active} color={color} />
             );
         case 'paint':
             return (

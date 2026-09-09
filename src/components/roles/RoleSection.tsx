@@ -9,7 +9,7 @@ export default function RoleSection() {
                 style={{
                     background: `radial-gradient(ellipse 65% 50% at 50% 50%, rgba(192, 38, 211, 0.045) 0%, transparent 70%)`
                 }}/>
-            <div className="relative mx-auto max-w-7xl">
+            <div className="relative mx-auto max-w-375">
                 {/* Heading */}
                 <div className="mb-16 text-center"
                     style={{ animation: 'slide-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both'}}>
@@ -21,7 +21,7 @@ export default function RoleSection() {
                     </p>
                 </div>
                 {/* Cards */}
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
+                <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
                     {roles.map((role, index) => (
                         <RoleCard key={role.slug} role={role} index={index} />
                     ))}
