@@ -4,34 +4,48 @@ export const projects: Project[] = [
     {
         slug: 'celestial-charm',
         title: 'Celestial Charm',
-        subtitle: '',
+        subtitle: 'A full-stack fandom-inspired e-commerce and personalization platform',
         roles: [
             'full-stack',
         ],
-        period: '',
-        duration: '',
-        description: '',
+        period: 'March 2025 - September 2025',
+        duration: '6 months',
+        description: 'Celestial Charm is a full-stack e-commerce and personalization platform inspired by K-pop, anime, fashion, beauty, books, and fandom culture. Users can explore themed products, create an account, complete quizzes, earn virtual gems, manage a cart and wishlist, purchase products, and view their inventory from a personalized dashboard.',
         responsibilities: [
-            '',
-            '',
-            '',
-            '',
+            'Designed and developed a responsive React storefront and personalized user dashboard',
+            'Built Express REST APIs for authentication, users, products, quizzes, reviews, and store operations',
+            'Created MongoDB and Mongoose data models for users, products, quiz results, gem bundles, and reviews',
+            'Implemented JWT authentication, protected routes, password hashing, cart checkout, wishlists, and virtual currency',
         ],
         impact: [
-            '',
-            '',
-            '',
-            '',
+            'Delivered an end-to-end shopping experience across K-pop, anime, fashion, fragrance, and jewelry collections',
+            'Created knowledge and personality quizzes with saved results, scoring, and virtual gem rewards',
+            'Integrated Google Books to provide genre-based book recommendations and purchasing links',
+            'Deployed the React frontend through Vercel and the Express API through Render',
         ],
         technologies: [
-            '',
-            '',
-            '',
-            '',
+            'React 19',
+            'Vite',
+            'JavaScript',
+            'Tailwind CSS',
+            'Bootstrap Icons',
+            'Node.js',
+            'Express',
+            'MongoDB',
+            'Mongoose',
+            'REST API',
+            'Google Books API',
+            'JWT',
+            'bcrypt',
+            'Vercel',
+            'Render',
+            'Canva',
+            'Framer Motion',
+            'Git'
         ],
-        color: '',
-        accentColor: '',
-        thumbnail: '',
+        color: "#f472b6",
+        accentColor: "#c026d3",
+        thumbnail: '/projects/celestial-charm/celestial-charm-logo.png',
         screenshots: [
             '',
             '',
@@ -40,16 +54,64 @@ export const projects: Project[] = [
         ],
         links: [
             {
-                label: '',
-                url: '',
+                label: 'View GitHub Repository',
+                url: 'https://github.com/ahezekiah/Celestial-Charm.git',
                 type: 'github',
+            },
+            {
+                label: 'View Live Website',
+                url: 'https://celestial-charm.vercel.app',
+                type: 'live',
             },
         ],
         milestones: [
             {
-                label: '',
-                time: '',
-                description: '',
+                label: 'Account System',
+                time: 'Week 1',
+                description:
+                    'Built account recovery, forgot-password functionality, password visibility controls, and core authentication features.',
+            },
+            {
+                label: 'Quiz Experience',
+                time: 'Week 2',
+                description:
+                    'Created the quiz pages and improved authenticated navigation and dashboard behavior.',
+            },
+            {
+                label: 'Profiles and Virtual Gems',
+                time: 'Week 3',
+                description:
+                    'Added profile personalization, quiz data, user gem balances, and the ability to use gems for purchases.',
+            },
+            {
+                label: 'Gem Store and Inventory',
+                time: 'Weeks 4–5',
+                description:
+                    'Developed quiz difficulty levels, gem bundles, gem purchases, product checkout, and purchased-item inventory.',
+            },
+            {
+                label: 'Reviews and Communication',
+                time: 'Weeks 6-7',
+                description:
+                    'Created the public reviews experience and began developing contact and user-submitted review features.',
+            },
+            {
+                label: 'Deployment',
+                time: 'Week 8',
+                description:
+                    'Deployed the React frontend through Vercel, the Express backend through Render, and prepared a desktop version of the application.',
+            },
+            {
+                label: 'Responsive Design and Content',
+                time: 'Week 9',
+                description:
+                    'Worked on responsive layouts, expanded product collections, and refined quiz and gem-bundle content.',
+            },
+            {
+                label: 'Presentation and Final Touches',
+                time: 'Final Week',
+                description:
+                    'Completed final styling checks, tested mobile and desktop layouts, and prepared the capstone presentation.',
             },
         ],
     },

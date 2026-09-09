@@ -80,7 +80,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
     ];
 
     return (
-        <div className="min-h-screen bg-[#06050f">
+        <div className="min-h-screen bg-[#06050f]">
             {/* Sticky Nav */}
             <div className="sticky top-0 z-30 border-b backdrop-blur-xl"
                 style={{
@@ -88,7 +88,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                     background: 'rgba(6, 5, 15, 0.9)'
                 }}>
                 <div className="mx-auto flex max-w-5xl items-center gap-4 px-6 py-4">
-                    <Link href='/#roles' className="flex items-center gap-2 text-sm font-medium text-[#8b7da8] transition-all hover:gap-3">
+                    <Link href={`/roles/${project.roles}`} className="flex items-center gap-2 text-sm font-medium text-[#8b7da8] transition-all hover:gap-3">
                         ← Back To Projects
                     </Link>
                     <div className="h-4 w-px bg-fuchsia-600/30" />
@@ -121,7 +121,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                         }}>
                         {project.duration}
                     </div>
-                    <h1 className="mb-4 bg-clip-text font-(family-name:--font-display) text-[clamp(2.5rem, 6vw, 4.5rem)] font-black leading-tight text-transparent"
+                    <h1 className="mb-4 bg-clip-text font-(family-name:--font-display) text-[clamp(2.5rem,6vw,4.5rem)] font-black leading-tight text-transparent"
                         style={{
                             backgroundImage: `linear-gradient(135deg, #f0eeff, ${project.color})`,
                             animation: 'slide-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.05 both'

@@ -15,7 +15,7 @@ export default function ProjectTimelineCard({ project, index, accentColor }: Pro
 
     return (
         <div className='relative'
-            style={{ 
+            style={{
                 animation: `slide-in-left 0.6s cubic-bezier(0.16,1,0.3,1) ${index * 0.1}s both`,
             }}>
             {/* Timeline Dot */}
@@ -28,7 +28,7 @@ export default function ProjectTimelineCard({ project, index, accentColor }: Pro
                     animation: `dot-pop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) ${index * 0.1}s both`,
                 }}>
                 {hovered && (
-                    <div className='h-1.5 w-1.5 rounded-full bg-[#06050f]'/>
+                    <div className='h-1.5 w-1.5 rounded-full bg-[#06050f]' />
                 )}
             </div>
             {/* Date */}
@@ -47,16 +47,16 @@ export default function ProjectTimelineCard({ project, index, accentColor }: Pro
                     transition: 'all 0.3s ease',
                 }}>
                 {/* Gradient Bar */}
-                <div className='h-1' 
-                    style={{ 
-                        background: `linear-gradient(to right, ${project.color}, ${project.accentColor})` 
+                <div className='h-1'
+                    style={{
+                        background: `linear-gradient(to right, ${project.color}, ${project.accentColor})`
                     }} />
                 <div className='p-6'>
                     {/* Header */}
                     <div className='mb-3 flex items-center justify-between gap-4'>
                         <div>
                             <h3 className='mb-1 font-(family-name:--font-display) text-xl font-bold'
-                                style={{ 
+                                style={{
                                     color: hovered ? project.color : '#f0eeff',
                                     transition: 'color 0.3s ease',
                                 }}>
@@ -92,11 +92,11 @@ export default function ProjectTimelineCard({ project, index, accentColor }: Pro
                         ))}
                         {project.responsibilities.length > 3 && (
                             <div className='font-mono text-xs'
-                                style={{ 
+                                style={{
                                     color: accentColor,
-                                    opacity:0.7
+                                    opacity: 0.7
                                 }}>
-                                + {project.responsibilities.length - 3}{" "}more tasks
+                                + {project.responsibilities.length - 3}{" "}more task(s)
                             </div>
                         )}
                     </div>
@@ -112,6 +112,15 @@ export default function ProjectTimelineCard({ project, index, accentColor }: Pro
                                 {tech}
                             </span>
                         ))}
+                        {project.technologies.length > 5 && (
+                            <div className='rounded-full px-2.5 py-1 font-mono text-xs'
+                                style={{
+                                    color: accentColor,
+                                    opacity: 0.7
+                                }}>
+                                    + {project.technologies.length - 5}
+                            </div>
+                        )}
                     </div>
                 </div>
             </Link>
