@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { Role } from "@/types/portfolio";
+import { projects } from "@/data/projects";
+import ProjectTimeline from '@/components/projects/ProjectTimeline';
 
 interface RoleDetailProps {
     role: Role;
@@ -10,6 +12,7 @@ interface RoleDetailProps {
 
 export default function RoleDetail({ role }: RoleDetailProps) {
     const [showProjects, setShowProjects ] = useState(false);
+    const roleProjects = projects.filter((project) => project.roles.includes(role.slug));
 
     return (
         <div className="min-h-screen bg-[#06050f]"
@@ -90,7 +93,7 @@ export default function RoleDetail({ role }: RoleDetailProps) {
                     </div>
                     {/* Responsibilities */}
                     <div style={{ animation: 'slide-in-right 0.7s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
-                        <h2 className="mb-6 fon-mono text-sm font-bold tracking-[0.15em" style={{ color: role.color }}>RESPONSIBILITIES</h2>
+                        <h2 className="mb-6 font-mono text-sm font-bold tracking-[0.15em]" style={{ color: role.color }}>RESPONSIBILITIES</h2>
                         <div className="space-y-3">
                             {role.responsibilities.map((responsibility, index) => (
                                 <div key={responsibility}
@@ -131,20 +134,7 @@ export default function RoleDetail({ role }: RoleDetailProps) {
                                     background: `linear-gradient(to left, ${role.color}40, transparent)`
                                 }}/>
                         </div>
-                        <div className="rounded-2xl border border-fuchsia-600/15 bg-[#0e0c1e] px-6 py-16 text-center">
-                            <p className="font-mono text-xs tracking-[0.15em]"
-                                style={{
-                                    color: role.color
-                                }}>
-                                PHASE 4
-                            </p>
-                            <h3 className="mt-3 font-(family-name:--font-display) text-2xl font-bold text-white">
-                                Project Timeline coming next.
-                            </h3>
-                            <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-[#8b7da8]">
-                                Your real projects will be filtered by this role and displayed here as an animated resume-style timeline.
-                            </p>
-                        </div>
+                        <ProjectTimeline projects={roleProjects} accentColor={role.color} />
                     </div>
                 )}
             </div>

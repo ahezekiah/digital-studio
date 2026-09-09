@@ -2,12 +2,6 @@ export type RoleSlug = 'frontend' | 'full-stack' | 'ui-ux' | 'graphic-design';
 export type SkillCategory = 'frontend' | 'backend' | 'database' | 'cloud' | 'ui-ux' | 'graphic-design' | 'tools';
 export type RoleAnimation = 'pancakes' | 'code' | 'paint' | 'graphics';
 
-export interface TimelineItem {
-    date: string;
-    title: string;
-    description: string;
-}
-
 export interface Role {
     slug: RoleSlug;
     title: string;
@@ -23,25 +17,35 @@ export interface Role {
     animation: RoleAnimation;
 }
 
+export interface ProjectMilestone {
+    label: string;
+    time: string;
+    description: string;
+}
+
+export interface ProjectLink {
+    label: string;
+    url: string;
+    type: 'github' | 'live' | 'figma' | 'canva' | 'adobe-xd';
+}
+
 export interface Project {
-    id: string;
     slug: string;
     title: string;
     subtitle: string;
+    roles: RoleSlug[];
+    period: string;
+    duration: string;
     description: string;
-    overview: string;
-    roles: RoleSlug;
-    technologies: string[];
-    skills: string[];
     responsibilities: string[];
-    timeline: TimelineItem[];
-    thumbnail: string;
-    screenshots: [];
-    githubUrl?: string;
-    liveUrl?: string;
-    figmaUrl?: string;
-    canvaUrl?: string;
-    featured: boolean;
+    impact: string[];
+    technologies: string[];
+    color: string;
+    accentColor: string;
+    thumbnail?: string;
+    screenshots?: string[];
+    links?: ProjectLink[];
+    milestones?: ProjectMilestone[];
 }
 
 export interface Skill {

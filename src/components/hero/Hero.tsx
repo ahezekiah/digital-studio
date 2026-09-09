@@ -65,7 +65,7 @@ export default function Hero() {
                         {/* CTAs (Call-to-Action) */}
                         <div className="mt-9 flex flex-wrap gap-4">
                             <motion.a
-                                href="/roles"
+                                href="/#roles"
                                 whileHover={reduceMotion ? undefined : { y: -3, scale: 1.02 }}
                                 whileTap={{ scale: 0.97}}
                                 className="group inline-flex items-center gap-2 rounded-full bg-linear-to-r from-fuchsia-600 to-violet-600 px-6 py-3.5 text-sm font-semibold text-white shadow-[0_0_30px_rgba(192,38,211,0.28)]">
@@ -73,7 +73,7 @@ export default function Hero() {
                                     <ArrowRight size={17} className="transition-transform group-hover:translate-x-1"/>
                             </motion.a>
                             <motion.a
-                                href="/contact"
+                                href="/#contact"
                                 whileHover={reduceMotion ? undefined : { y: -3 }}
                                 whileTap={{ scale: 0.97 }}
                                 className="inline-flex items-center rounded-full border border-white/10 bg-white/3 px-6 py-3.5 text-sm font-semibold text-white/80 backdrop-blur transition hover:border-fuchsia-400/30 hover:bg-white/6 hover:text-white">
