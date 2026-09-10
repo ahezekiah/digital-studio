@@ -22,7 +22,7 @@ export default function ProjectGallery({ images, title, color }: ProjectGalleryP
                     See It In Action.
                 </h2>
             </div>
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
                 {images.map((image, index) => (
                     <div key={index} className="group relative aspect-16/10 overflow-hidden rounded-2xl border border-white/10 bg-[#0e0c1e]"
                         style={{
