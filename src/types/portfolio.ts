@@ -26,7 +26,7 @@ export interface ProjectMilestone {
 export interface ProjectLink {
     label: string;
     url: string;
-    type: 'github' | 'live' | 'figma' | 'canva' | 'adobe-xd';
+    type: 'github' | 'live' | 'figma' | 'canva' | 'adobe-xd' | 'framer';
 }
 
 export interface Project {
