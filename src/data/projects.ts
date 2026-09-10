@@ -1670,58 +1670,7 @@ export const projects: Project[] = [
             },
         ],
     },
-    {
-        slug: '',
-        title: '',
-        subtitle: '',
-        roles: [
-            'frontend',
-        ],
-        period: '',
-        duration: '',
-        description: '',
-        responsibilities: [
-            '',
-            '',
-            '',
-            '',
-        ],
-        impact: [
-            '',
-            '',
-            '',
-            '',
-        ],
-        technologies: [
-            '',
-            '',
-            '',
-            '',
-        ],
-        color: '',
-        accentColor: '',
-        thumbnail: '',
-        screenshots: [
-            '',
-            '',
-            '',
-            '',
-        ],
-        links: [
-            {
-                label: '',
-                url: '',
-                type: 'github',
-            },
-        ],
-        milestones: [
-            {
-                label: '',
-                time: '',
-                description: '',
-            },
-        ],
-    },
+
     {
         slug: '',
         title: '',
