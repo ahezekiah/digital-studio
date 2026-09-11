@@ -1,5 +1,5 @@
 export type RoleSlug = 'frontend' | 'full-stack' | 'ui-ux' | 'graphic-design' | 'mobile-frontend';
-export type SkillCategory = 'frontend' | 'backend' | 'mobile' | 'database-cloud' | 'ui-ux' | 'graphic-design' | 'tools';
+export type SkillCategory = 'frontend' | 'mobile' | 'desktop' | 'backend' |'database-cloud' | 'ui-ux' | 'graphic-design' | 'tools';
 export type RoleAnimation = 'pancakes' | 'code' | 'mobile' | 'paint' | 'graphics';
 
 export interface Role {
