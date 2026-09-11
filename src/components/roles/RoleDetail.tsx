@@ -73,7 +73,7 @@ export default function RoleDetail({ role }: RoleDetailProps) {
                             ))}
                         </div>
                         <button type="button" onClick={() => setShowProjects(true)}
-                            className="flex items-center gap-3 rounded-full px-8 py-4 font-(family-name:--font-display) text-sm font-bold text-white transition-all duration-300"
+                            className="flex items-center gap-3 rounded-full px-8 py-4 font-(family-name:--font-display) text-sm font-bold text-white transition-all duration-300 cursor-pointer"
                             style={{
                                 background: `linear-gradient(135deg, ${role.color}, ${role.color}aa)`,
                                 boxShadow: `0 0 30px ${role.glowColor}`
