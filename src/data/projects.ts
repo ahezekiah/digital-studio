@@ -1023,67 +1023,67 @@ export const projects: Project[] = [
             },
         ],
         milestones: [
-        {
-            label: 'Planning and Project Foundation',
-            time: 'Early March 2025',
-            description:
-                'Defined the platform concept, planned its core features, established the React and Express applications, and created the initial storefront structure.',
-        },
-        {
-            label: 'Authentication and Account System',
-            time: 'Late March - Early April 2025',
-            description:
-                'Implemented registration, login, protected routes, password hashing, account recovery, forgot-password functionality, and password visibility controls.',
-        },
-        {
-            label: 'Quizzes and User Dashboard',
-            time: 'Late April 2025',
-            description:
-                'Created knowledge and personality quizzes, added scoring and saved results, and developed the personalized user dashboard.',
-        },
-        {
-            label: 'Profiles and Virtual Currency',
-            time: 'Early May 2025',
-            description:
-                'Expanded user profiles with quiz information, gem balances, personalized content, and virtual-currency functionality.',
-        },
-        {
-            label: 'Product Collections and Storefront',
-            time: 'Mid-May 2025',
-            description:
-                'Built storefront collections for K-pop, anime, fashion, fragrances, jewelry, and other fandom-inspired products.',
-        },
-        {
-            label: 'Gem Store and Purchasing',
-            time: 'Late May - Early June 2025',
-            description:
-                'Added quiz difficulty levels, gem rewards, purchasable gem bundles, product checkout, and gem-based transactions.',
-        },
-        {
-            label: 'Cart, Wishlist, and Inventory',
-            time: 'Late June 2025',
-            description:
-                'Implemented cart management, wishlists, checkout workflows, and a personalized inventory for purchased products.',
-        },
-        {
-            label: 'Books, Reviews, and Communication',
-            time: 'July 2025',
-            description:
-                'Integrated Google Books recommendations, developed the public reviews experience, and worked on contact and user-submitted content features.',
-        },
-        {
-            label: 'Responsive Design and Content Expansion',
-            time: 'August 2025',
-            description:
-                'Improved mobile and desktop responsiveness, expanded product collections, refined navigation, and polished the visual presentation.',
-        },
-        {
-            label: 'Testing, Deployment, and Presentation',
-            time: 'September 2025',
-            description:
-                'Tested the complete application, resolved final issues, deployed the frontend through Vercel and backend through Render, and prepared the capstone presentation.',
-        },
-    ],
+            {
+                label: 'Planning and Project Foundation',
+                time: 'Early March 2025',
+                description:
+                    'Defined the platform concept, planned its core features, established the React and Express applications, and created the initial storefront structure.',
+            },
+            {
+                label: 'Authentication and Account System',
+                time: 'Late March - Early April 2025',
+                description:
+                    'Implemented registration, login, protected routes, password hashing, account recovery, forgot-password functionality, and password visibility controls.',
+            },
+            {
+                label: 'Quizzes and User Dashboard',
+                time: 'Late April 2025',
+                description:
+                    'Created knowledge and personality quizzes, added scoring and saved results, and developed the personalized user dashboard.',
+            },
+            {
+                label: 'Profiles and Virtual Currency',
+                time: 'Early May 2025',
+                description:
+                    'Expanded user profiles with quiz information, gem balances, personalized content, and virtual-currency functionality.',
+            },
+            {
+                label: 'Product Collections and Storefront',
+                time: 'Mid-May 2025',
+                description:
+                    'Built storefront collections for K-pop, anime, fashion, fragrances, jewelry, and other fandom-inspired products.',
+            },
+            {
+                label: 'Gem Store and Purchasing',
+                time: 'Late May - Early June 2025',
+                description:
+                    'Added quiz difficulty levels, gem rewards, purchasable gem bundles, product checkout, and gem-based transactions.',
+            },
+            {
+                label: 'Cart, Wishlist, and Inventory',
+                time: 'Late June 2025',
+                description:
+                    'Implemented cart management, wishlists, checkout workflows, and a personalized inventory for purchased products.',
+            },
+            {
+                label: 'Books, Reviews, and Communication',
+                time: 'July 2025',
+                description:
+                    'Integrated Google Books recommendations, developed the public reviews experience, and worked on contact and user-submitted content features.',
+            },
+            {
+                label: 'Responsive Design and Content Expansion',
+                time: 'August 2025',
+                description:
+                    'Improved mobile and desktop responsiveness, expanded product collections, refined navigation, and polished the visual presentation.',
+            },
+            {
+                label: 'Testing, Deployment, and Presentation',
+                time: 'September 2025',
+                description:
+                    'Tested the complete application, resolved final issues, deployed the frontend through Vercel and backend through Render, and prepared the capstone presentation.',
+            },
+        ],
     },
 
 
@@ -1117,7 +1117,7 @@ export const projects: Project[] = [
             'SharedPreferences',
             'Material Design 3',
             'Open Library API',
-            'Jikan APIs',
+            'Jikan API',
             'HTTP',
             'Cached Network Image',
             'Lottie'
