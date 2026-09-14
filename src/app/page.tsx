@@ -1,7 +1,8 @@
 import Hero from "@/components/hero/Hero";
 import Navbar from "@/components/layout/Navbar";
 import RoleSection from "@/components/roles/RoleSection";
-import SkillsSection from "@/components/skills/SkillsSection";  
+import SkillsSection from "@/components/skills/SkillsSection"; 
+import AboutSection from '@/components/about/AboutSection';
 
 export default function Home() {
   return (
@@ -15,7 +16,7 @@ export default function Home() {
           }}/>
         <RoleSection />
         <SkillsSection />
-        <section id="about" className="min-h-[30vh]"/>
+        <AboutSection />
         <section id="contact" className="min-h-[30vh]"/>
       </main>
     </>
