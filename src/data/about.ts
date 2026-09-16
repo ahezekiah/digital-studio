@@ -14,28 +14,28 @@ export const aboutData = {
 export const journey = [
     {
         year: '2022',
-        title: '',
-        description: ''
+        title: 'Started Coding',
+        description: 'Began learning programming fundamentals and builing early development projects.'
     },
     {
         year: '2023',
-        title: '',
-        description: ''
+        title: 'Web Design & Developement',
+        description: 'Expanaded into frontend developement, interface design, responsive layouts, and modern technologies.'
     },
     {
         year: '2024',
-        title: '',
-        description: ''
+        title: 'Full-Stack Development',
+        description: 'Started builing applications with frontend frameworks, backend APIs, authentication, databases, and deployment workflows.'
     },
     {
         year: '2025',
-        title: '',
-        description: ''
+        title: 'Mobile & Product Design',
+        description: 'Expanded into Flutter mobile development, UI/UX workflows, design systems, and larger application projects.'
     },
     {
         year: '2026',
-        title: '',
-        description: ''
+        title: 'Portfolio & Production Projects',
+        description: 'Focused on polishing production-ready applications, deployment, portfolio case studies, mobile interfaces, and full-stack project presentation.'
     },
     // {
     //     year: '2027',
@@ -51,15 +51,15 @@ export const journey = [
 
 export const education = [
     {
-        school: '',
-        program: '',
-        status: '',
-        description: ''
+        school: 'Neumont University (2022 - 2026)',
+        program: 'Web Design & Development',
+        status: 'Bachelor of Science (BS)',
+        description: 'Coursework focused on frontend development, backend systems, databases, mobile development, UI/UX, cloud technologies, and software project development.'
     },
     // {
-    //     school: '',
-    //     program: '',
-    //     status: '',
+    //     school: 'Boston University (2028 - )',
+    //     program: 'Computer Information Systems, Web Application Development Concentration',
+    //     status: 'Master of Science (MS)',
     //     description: ''
     // },
     // {

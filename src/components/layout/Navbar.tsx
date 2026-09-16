@@ -57,7 +57,7 @@ export default function Navbar() {
                         AH
                     </span>
                     <span className="hidden font-mono text-xs text-fuchsia-400/80 sm:inline">
-                        {'// developer + designer'}
+                        {'// Developer + Designer'}
                     </span>
                 </Link>
                 {/* Desktop */}
