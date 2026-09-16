@@ -148,11 +148,11 @@ function EducationSection() {
 
 export default function AboutSection() {
     return (
-        <section id="about" className="relative overflow-hiddenpx-6 py-24">
+        <section id="about" className="relative overflow-x-clip px-6 py-24">
             <div className="pointer-events-none absolute inset-0"
                 style={{
                     background: `radial-gradient(ellipse 60% 40% at 20% 30%, rgba(192, 38, 211, 0.08), transparent 70%),
-                                    radial-gradient(ellipse 50% 40% at 805 70%, rgba(34, 211, 238, 0.06), transparent 70%)`
+                                    radial-gradient(ellipse 50% 40% at 80% 70%, rgba(34, 211, 238, 0.06), transparent 70%)`
                 }} />
             <div className="relative mx-auto max-w-7xl">
                 <motion.div className="mb-16 text-center"
@@ -165,7 +165,7 @@ export default function AboutSection() {
                         }}>
                         {'// About Me'}
                     </p>
-                    <h2 className="gradient-text text-4xl font-black md:text-5xl">
+                    <h2 className="gradient-text text-4xl font-black leading-[1.2] md:text-5xl">
                         Developer. Designer. Builder
                     </h2>
                     <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-[#8b7da8]">

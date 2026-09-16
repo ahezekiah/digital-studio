@@ -102,6 +102,9 @@ code, pre, .mono {
 ============================= */
 
 .gradient-text {
+  display: inline-block;
+  padding-bottom: 0.15em;
+  overflow: visible;
   background: linear-gradient(135deg, #ffffff 0%, #d8b4fe 45%, #c026d3 100%);
   background-clip: text;
   -webkit-background-clip: text;
