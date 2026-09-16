@@ -51,7 +51,7 @@ export const journey = [
 
 export const education = [
     {
-        school: 'Neumont University (2022 - 2026)',
+        school: 'Neumont College of Computer Science (2022 - 2026)',
         program: 'Web Design & Development',
         status: 'Bachelor of Science (BS)',
         description: 'Coursework focused on frontend development, backend systems, databases, mobile development, UI/UX, cloud technologies, and software project development.'
