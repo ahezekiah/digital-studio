@@ -67,10 +67,10 @@ export default function Navbar() {
                             {link.label}
                         </Link>
                     ))}
-                    <Link href='#contact' 
+                    <a href='#contact' 
                         className="rounded-full bg-linear-to-r from-fuchsia-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_25px_rgba(192,38,211,0.25)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_35px_rgba(192,38,211,0.5)]">
                         Let&apos;s Talk
-                    </Link>
+                    </a>
                 </div>
                 {/* Mobile Button */}
                 <button 
