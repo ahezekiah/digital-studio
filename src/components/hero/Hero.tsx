@@ -34,17 +34,17 @@ export default function Hero() {
     }
 
     const heroRef = useRef<HTMLElement>(null);
-    const { scrollYProgress } = useScroll({ 
-        target: heroRef, 
+    const { scrollYProgress } = useScroll({
+        target: heroRef,
         offset: [
             'start start',
             'end start'
         ]
     });
 
-    const sceneY = useTransform( scrollYProgress, [0, 1], [0, 100]);
-    const textY = useTransform( scrollYProgress, [0, 1], [0, 50]);
-    const heroOpacity = useTransform( scrollYProgress, [0, 0.8], [1, 0]);
+    const sceneY = useTransform(scrollYProgress, [0, 1], [0, 100]);
+    const textY = useTransform(scrollYProgress, [0, 1], [0, 50]);
+    const heroOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
     return (
         <section id="home" className="relative flex min-h-screen items-center overflow-hidden px-6 pb-20 pt-28" ref={heroRef}>
             {/* Background */}
@@ -75,6 +75,7 @@ export default function Hero() {
                     initial={reduceMotion ? false : undefined}
                     animate='visible'
                     variants={heroContainer}
+                    style={reduceMotion ? undefined : { y: textY, opacity: heroOpacity }}
                     className="order-2 lg:order-1">
                     <motion.div
                         variants={heroItem}
@@ -140,14 +141,7 @@ export default function Hero() {
                             </Link>
                         </div>
                     </motion.div>
-
-                    {/* Developer Visual */}
-                    <motion.div className="order-1 lg:order-2"
-                        style={reduceMotion ? undefined : { y: textY, opacity: heroOpacity }}>
-                        <DeveloperScene />
-                    </motion.div>
-
-                    <motion.div aria-hidden='true' 
+                    <motion.div aria-hidden='true'
                         className="pointer-events-none absolute left-[15%] top-[25%] h-72 w-72 rounded-full bg-[#c026d3]/10 blur-[100px]"
                         animate={reduceMotion ? undefined : {
                             x: [0, 40, -20, 0],
@@ -158,8 +152,8 @@ export default function Hero() {
                             duration: 14,
                             repeat: Infinity,
                             ease: 'easeInOut'
-                        }}/>
-                    <motion.div aria-hidden='true' 
+                        }} />
+                    <motion.div aria-hidden='true'
                         className="pointer-events-none absolute bottom-[15%] right-[10%] h-64 w-64 rounded-full bg-[#22d3ee]/10 blur-[110px]"
                         animate={reduceMotion ? undefined : {
                             x: [0, -35, 25, 0],
@@ -169,8 +163,7 @@ export default function Hero() {
                             duration: 17,
                             repeat: Infinity,
                             ease: 'easeInOut'
-                        }}/>
-                    
+                        }} />
                     <motion.div variants={heroItem}>
                         {/* Scroll Indicator */}
                         <motion.a
@@ -182,6 +175,11 @@ export default function Hero() {
                             <ArrowDown size={16} />
                         </motion.a>
                     </motion.div>
+                </motion.div>
+                {/* Developer Visual */}
+                <motion.div className="order-1 lg:order-2"
+                    style={reduceMotion ? undefined : { y: sceneY }}>
+                    <DeveloperScene />
                 </motion.div>
             </div>
         </section>
