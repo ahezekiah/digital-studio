@@ -3,6 +3,8 @@ import Navbar from "@/components/layout/Navbar";
 import RoleSection from "@/components/roles/RoleSection";
 import SkillsSection from "@/components/skills/SkillsSection"; 
 import AboutSection from '@/components/about/AboutSection';
+import ContactSection from '@/components/contact/ContactSection';
+import Footer from '@/components/layout/Footer';
 
 export default function Home() {
   return (
@@ -17,8 +19,9 @@ export default function Home() {
         <RoleSection />
         <SkillsSection />
         <AboutSection />
-        <section id="contact" className="min-h-[30vh]"/>
+        <ContactSection />
       </main>
+      <Footer/>
     </>
   );
 }
