@@ -2,7 +2,7 @@ export interface ContactLink {
     label: string;
     value: string;
     href: string;
-    type: 'email' | 'github' | 'linkedin' | 'resume'
+    type: 'email' | 'github' | 'linkedin' | 'discord' | 'resume'
 }
 
 export const contactLinks: ContactLink[] = [
@@ -13,17 +13,24 @@ export const contactLinks: ContactLink[] = [
         type: 'email'
     },
     {
+        label: 'LinkedIn',
+        value: 'Connect With Me',
+        href: 'https://www.linkedin.com/in/amanda-hezekiah',
+        type: 'linkedin'
+    },
+    {
         label: 'GitHub',
         value: '@ahezekiah',
         href: 'https://github.com/ahezekiah',
         type: 'github'
     },
     {
-        label: 'LinkedIn',
-        value: 'Connect With Me',
-        href: 'www.linkedin.com/in/amanda-hezekiah',
-        type: 'linkedin'
+        label: 'Discord',
+        value: '@mandabratmad',
+        href: 'https://discord.com/users/867177172502446080',
+        type: 'discord'
     },
+
     {
         label: 'Full-Stack Developer',
         value: 'View My Resume',

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { GitHub, LinkedIn } from "@deemlol/next-icons";
+import { GitHub, LinkedIn, Discord } from "@deemlol/next-icons";
 
 const navigation = [
     {

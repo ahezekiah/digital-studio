@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowDown, ArrowRight, GitHub, LinkedIn } from "@deemlol/next-icons";
+import { ArrowDown, ArrowRight, GitHub, LinkedIn, Discord } from "@deemlol/next-icons";
 import { motion, useReducedMotion } from "motion/react";
 import DeveloperScene from "./DeveloperScene";
 import Typewriter from "./Typewriter";
@@ -86,11 +86,15 @@ export default function Hero() {
                                 Find Me
                             </span>
                             <div className="h-px w-10 bg-white/10" />
-                            <Link href='https://github.com/ahezekiah' target="_blank" rel="noreferrer" aria-label="GitHub" className="text-white/40 transition hover:text-fuchsia-300">
+                            <Link href='https://www.linkedin.com/in/amanda-hezekiah' target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-white/40 transition hover:text-fuchsia-300">
+                                <LinkedIn size={19} />
+                            </Link>
+                            <Link href='https://github.com/ahezekiah' target="_blank" rel="noreferrer" aria-label="GitHub" className="text-white/40 transition hover:text-cyan-300">
                                 <GitHub size={19} />
                             </Link>
-                            <Link href='https://www.linkedin.com/in/amanda-hezekiah' target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-white/40 transition hover:text-cyan-300">
-                                <LinkedIn size={19} />
+                            
+                            <Link href='https://discord.com/users/867177172502446080' target="_blank" rel="noreferrer" aria-label="Discord" className="text-white/40 transition hover:text-fuchsia-300">
+                                <Discord size={19} />
                             </Link>
                         </div>
                 </motion.div>
