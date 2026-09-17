@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Outfit } from "next/font/google";
 import MotionProvider from "@/components/animation/MotionProvider";
+import ScrollProgress from "@/components/animation/ScrollProgress";
 import "./globals.css";
 
 const inter = Inter({
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <body className={`${inter.variable} ${outfit.variable} ${jetBrainsMono.variable}`}>
         <MotionProvider>
+          <ScrollProgress />
           {children}
         </MotionProvider>
       </body>
