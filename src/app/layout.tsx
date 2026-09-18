@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteConfig } from "@/config/site";
 import { Inter, JetBrains_Mono, Outfit } from "next/font/google";
 import MotionProvider from "@/components/animation/MotionProvider";
 import ScrollProgress from "@/components/animation/ScrollProgress";
@@ -20,12 +21,42 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
-    default: 'Amanda Hezekiah | Developer & Designer',
-    template: '%s | Amanda Hezekiah'
+    default: siteConfig.title,
+    template: `%s | ${siteConfig.name}`
   },
-  description: "Portfolio of Amanda Hezekiah, a Front & Full-Stack Developer and UI/UX & Graphic Designer.",
-};
+  description: siteConfig.description,
+  authors: [{ name: siteConfig.name }],
+  creator: siteConfig.name,
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: siteConfig.title,
+    description: siteConfig.description,
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name}'s Portfolio`
+      }
+    ]
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: siteConfig.title,
+    description: siteConfig.description,
+    images: ['/og-image.png']
+  },
+  robots: {
+    index: true,
+    follow: true
+  }
+}
+
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode; }>) {
   return (
