@@ -67,6 +67,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <ScrollProgress />
           {children}
         </MotionProvider>
+        <Analytics/>
       </body>
     </html>
   );
