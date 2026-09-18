@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site";
 import { Inter, JetBrains_Mono, Outfit } from "next/font/google";
 import MotionProvider from "@/components/animation/MotionProvider";
 import ScrollProgress from "@/components/animation/ScrollProgress";
+import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 
 const inter = Inter({
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <ScrollProgress />
           {children}
         </MotionProvider>
+        <Analytics/>
       </body>
     </html>
   );
