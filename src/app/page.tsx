@@ -5,6 +5,7 @@ import SkillsSection from "@/components/skills/SkillsSection";
 import AboutSection from '@/components/about/AboutSection';
 import ContactSection from '@/components/contact/ContactSection';
 import Footer from '@/components/layout/Footer';
+import SectionDivider from "@/components/animation/SectionDivider";
 
 export default function Home() {
   return (
@@ -12,13 +13,13 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <div className="mx-auto h-px max-w-6xl"
-          style={{
-            background: `linear-gradient(90deg, transparent, rgba(192,38,211,0.3), transparent)`
-          }}/>
+        <SectionDivider/>
         <RoleSection />
+        <SectionDivider/>
         <SkillsSection />
+        <SectionDivider/>
         <AboutSection />
+        <SectionDivider/>
         <ContactSection />
       </main>
       <Footer/>

@@ -1,6 +1,7 @@
 'use client';
 
-import { motion } from "motion/react";
+import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
+import { useRef } from "react";
 import { aboutData, journey, education } from "@/data/about";
 
 function AboutCard() {
@@ -25,7 +26,7 @@ function AboutCard() {
                     }}>
                     WHO I AM
                 </p>
-                <h3 className="mb-5 text-3xl font-black text-[#f0eeff]">Builing Across Code And Design</h3>
+                <h3 className="mb-5 text-3xl font-black text-[#f0eeff]">Building Across Code And Design</h3>
                 <p className="mb-4 leading-relaxed text-[#8b7da8]">{aboutData.intro}</p>
                 <p className="leading-relaxed text-[#8b7da8]">{aboutData.description}</p>
                 <div className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -33,7 +34,7 @@ function AboutCard() {
                         <div key={highlight} className="flex items-start gap-3 rounded-xl border border-white/5 bg-white/2 p-3">
                             <span className="mt-0.5"
                                 style={{
-                                    color: '#c036d3'
+                                    color: '#c026d3'
                                 }}>
                                 ◆
                             </span>
@@ -47,6 +48,21 @@ function AboutCard() {
 }
 
 function JourneyTimeline() {
+    const timelineRef = useRef<HTMLDivElement>(null);
+    const reduceMotion = useReducedMotion();
+    const { scrollYProgress } = useScroll({ 
+        target: timelineRef, 
+        offset: [
+            'start 80%', 
+            'end 35%'
+        ]
+    });
+    const timelineProgress = useSpring(scrollYProgress, {
+        stiffness: 100,
+        damping: 30,
+        mass: 0.4,
+        restDelta: 0.001
+    })
     return (
         <motion.div initial={{ opacity: 0, x: 40 }} whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.7, delay: 0.1 }}>
@@ -60,16 +76,22 @@ function JourneyTimeline() {
                 </p>
                 <h3 className="mt-2 text-3xl font-black text-[#f0eeff]">From The First Code To Building Full Projects.</h3>
             </div>
-            <div className="relative pl-10">
-                <div className="absolute bottom-0 left-2.75 top-0 w-px"
+            <div className="relative pl-10" ref={timelineRef}>
+                <div className="absolute bottom-0 left-2.75 top-0 w-px bg-white/8"
                     style={{
                         background: `linear-gradient(to bottom, #c026d3, #818cf8, #34d399, transparent)`
                     }} />
+                <motion.div className="absolute bottom-0 left-2.75 top-0 w-px origin-top"
+                    style={{
+                        scaleY: reduceMotion ? 1 : timelineProgress,
+                        background: 'linear-gradient(to bottom, #c026d3, #818cf8, #34d399)',
+                        boxShadow: '0 0 14px rgba(192, 38, 211, 0.35)'
+                    }}/>
                 <div className="space-y-8">
                     {journey.map((item, index) => (
                         <motion.div key={item.year} className="relative"
-                            initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.45, delay: index * 0.08 }}>
+                            initial={reduceMotion ? false : { opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.45, delay: index * 0.08, ease: [0.16, 1, 0.3, 1] }}>
                             <div className="absolute -left-8.5 top-1 h-3 w-3 rounded-full"
                                 style={{
                                     background: index % 2 === 0 ? '#c026d3' : '#818cf8',
@@ -176,7 +198,7 @@ export default function AboutSection() {
                     <AboutCard />
                     <JourneyTimeline />
                 </div>
-                <EducationSection />
+                <EducationSection /> 
             </div>
         </section>
     );

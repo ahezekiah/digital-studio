@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight, GitHub, LinkedIn, Download, Mail, Discord } from "@deemlol/next-icons";
 import { contactLinks, type ContactLink } from "@/data/contact";
 
@@ -51,6 +51,7 @@ function ContactCard({ link, index }: { link: ContactLink; index: number; }) {
 }
 
 export default function ContactSection() {
+    const reduceMotion = useReducedMotion();
     return (
         <section id="contact" className="relative overflow-hidden px-6 pb-16 pt-28">
             <div className="pointer-events-none absolute inset-0"
@@ -98,22 +99,37 @@ export default function ContactSection() {
                 </motion.div>
                 <div className="mt-14 grid gap-4 sm:grid-cols-2">
                     {contactLinks.map((link, index) => (
-                        <ContactCard key={link.type} link={link} index={index}/>
+                        <ContactCard key={`${link.type}-${link.label}-${link.href}`} link={link} index={index}/>
                     ))}
                 </div>
                 <motion.div className="mt-10 flex justify-center"
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.2 }}>
-                    <a href={contactLinks.find((link) => link.type === 'email')?.href}
+                    <motion.a href={contactLinks.find((link) => link.type === 'email')?.href}
                         className="group inline-flex items-center gap-3 rounded-full px-8 py-4 font-bold text-white transition-transform duration-300 hover:-translate-y-1"
                         style={{
                             background: 'linear-gradient(135deg, #c026d3, #7c3aed)',
                             boxShadow: '0 0 35px rgba(192, 38, 211, 0.3)'
+                        }}
+                        whileHover={{ y: -4, scale: 1.02 }} whileTap={{ scale: 0.97}} 
+                        animate={reduceMotion ? undefined : {
+                            boxShadow: [
+                                '0 0 30px rgba(192, 38, 211, 0.25)',
+                                '0 0 50px rgba(192, 38, 211, 0.45)',
+                                '0 0 30px rgba(192, 38, 211, 0.25)',
+                            ]
+                        }}
+                        transition={{
+                            boxShadow: {
+                                duration: 3,
+                                repeat: Infinity,
+                                ease: 'easeInOut'
+                            }
                         }}>
                         <Mail size={18}/>
                         Let&apos;s Talk
                         <ArrowUpRight size={17} className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"/>
-                    </a>
+                    </motion.a>
                 </motion.div>
             </div>
         </section>

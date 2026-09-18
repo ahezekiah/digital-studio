@@ -42,9 +42,9 @@ export default function Hero() {
         ]
     });
 
-    const sceneY = useTransform(scrollYProgress, [0, 1], [0, 100]);
-    const textY = useTransform(scrollYProgress, [0, 1], [0, 50]);
-    const heroOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
+    const sceneY = useTransform(scrollYProgress, [0, 1], [0, -100]);
+    const textY = useTransform(scrollYProgress, [0, 1], [0, -45]);
+    const heroOpacity = useTransform(scrollYProgress, [0, 0.7, 1], [1, 0.6, 0]);
     return (
         <section id="home" className="relative flex min-h-screen items-center overflow-hidden px-6 pb-20 pt-28" ref={heroRef}>
             {/* Background */}
@@ -72,7 +72,7 @@ export default function Hero() {
             <div className="relative z-20 mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8">
                 {/* Copy */}
                 <motion.div
-                    initial={reduceMotion ? false : undefined}
+                    initial={reduceMotion ? false : 'hidden'}
                     animate='visible'
                     variants={heroContainer}
                     style={reduceMotion ? undefined : { y: textY, opacity: heroOpacity }}
@@ -129,15 +129,15 @@ export default function Hero() {
                                 Find Me
                             </span>
                             <div className="h-px w-10 bg-white/10" />
-                            <Link href='https://www.linkedin.com/in/amanda-hezekiah' target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-white/40 transition hover:text-fuchsia-300">
-                                <LinkedIn size={19} />
+                            <Link href='https://www.linkedin.com/in/amanda-hezekiah' target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                                <LinkedIn size={19} className="text-white transition hover:text-fuchsia-300"/>
                             </Link>
-                            <Link href='https://github.com/ahezekiah' target="_blank" rel="noreferrer" aria-label="GitHub" className="text-white/40 transition hover:text-cyan-300">
-                                <GitHub size={19} />
+                            <Link href='https://github.com/ahezekiah' target="_blank" rel="noreferrer" aria-label="GitHub" >
+                                <GitHub size={19} className="text-white transition hover:text-cyan-300"/>
                             </Link>
 
-                            <Link href='https://discord.com/users/867177172502446080' target="_blank" rel="noreferrer" aria-label="Discord" className="text-white/40 transition hover:text-fuchsia-300">
-                                <Discord size={19} />
+                            <Link href='https://discord.com/users/867177172502446080' target="_blank" rel="noreferrer" aria-label="Discord">
+                                <Discord size={19} className="text-white transition hover:text-fuchsia-300"/>
                             </Link>
                         </div>
                     </motion.div>
@@ -164,17 +164,6 @@ export default function Hero() {
                             repeat: Infinity,
                             ease: 'easeInOut'
                         }} />
-                    <motion.div variants={heroItem}>
-                        {/* Scroll Indicator */}
-                        <motion.a
-                            href="/#roles"
-                            animate={reduceMotion ? undefined : { y: [0, 7, 0] }}
-                            transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-                            className="absolute bottom-8 left-1/2 z-20 hidden -translate-x-1/2 flex-col items-center gap-2 text-white/25 lg:flex">
-                            <span className="font-mono text-[9px] uppercase tracking-[0.2em]">Scroll</span>
-                            <ArrowDown size={16} />
-                        </motion.a>
-                    </motion.div>
                 </motion.div>
                 {/* Developer Visual */}
                 <motion.div className="order-1 lg:order-2"
@@ -182,6 +171,20 @@ export default function Hero() {
                     <DeveloperScene />
                 </motion.div>
             </div>
+            <motion.div initial={reduceMotion ? false : {opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0}} transition={{ duration: 0.5, delay: reduceMotion ? 0 : 0.9}}
+                className="absolute bottom-8 left-1/2 z-20 hidden -translate-x-1/2 lg:block">
+                {/* Scroll Indicator */}
+                <motion.a
+                    href="#roles"
+                    animate={reduceMotion ? undefined : { y: [0, 7, 0] }}
+                    aria-label="Scroll to Roles Section"
+                    transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
+                    className="flex cursor-pointer flex-col items-center gap-2 text-white/40 transition-colors hover:text-fuchsia-300">
+                    <span className="font-mono text-[9px] uppercase tracking-[0.2em]">Scroll</span>
+                    <ArrowDown size={16} />
+                </motion.a>
+            </motion.div>
         </section>
     );
 }

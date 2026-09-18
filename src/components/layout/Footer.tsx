@@ -49,16 +49,16 @@ export default function Footer() {
                     </nav> 
                     <div className="flex gap-3">
                         <a href="https://www.linkedin.com/in/amanda-hezekiah" target="_blank" rel="noopeneer noreferrer" aria-label="LinkedIn"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/8 text-[#8b7da8] transition-all hover:border-[#c026d3]/40 hover:text-[#c026d3]">
-                            <LinkedIn size={18} />
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/8 text-[#8b7da8] transition-all hover:border-[#c026d3]/40">
+                            <LinkedIn size={18} className="hover:text-[#c026d3]"/>
                         </a>
                         <a href="https://github.com/ahezekiah" target="_blank" rel="noopeneer noreferrer" aria-label="GitHub"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/8 text-[#8b7da8] transition-all hover:border-[#818cf8]/40 hover:text-[#818cf8]">
-                            <GitHub size={18} />
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/8 text-[#8b7da8] transition-all hover:border-[#818cf8]/40 ">
+                            <GitHub size={18} className="hover:text-[#818cf8]"/>
                         </a>
                         <a href="https://discord.com/users/867177172502446080" target="_blank" rel="noopeneer noreferrer" aria-label="Discord"
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/8 text-[#8b7da8] transition-all hover:border-[#c026d3]/40 hover:text-[#c026d3]">
-                            <Discord size={18} />
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/8 text-[#8b7da8] transition-all hover:border-[#c026d3]/40 ">
+                            <Discord size={18} className="hover:text-[#c026d3]"/>
                         </a>
                     </div>
                 </div>
