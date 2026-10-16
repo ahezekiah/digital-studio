@@ -37,7 +37,7 @@ export default function Footer() {
                             <span className="font-mono text-xs text-[#c026d3]">{'// Developer + Designer'}</span>
                         </Link>
                         <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#8b7da8]">
-                            Developer and designer builing web, mobile, and interactive digital experiences.
+                            Developer and designer building web, mobile, and interactive digital experiences.
                         </p>
                     </div>
                     <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-3">

@@ -1,6 +1,6 @@
 export const aboutData = {
     intro: 'I am a recent Web Design & Development graduate that focuses on building expressive, responsive digital experiences and across web, mobile, UI/UX, and visual design.',
-    description: 'I enjoy working across both devvlopment and design, from planning interfaces and builing reusable frontend components to connecting APIs, managing application data, and polishing the final user experience. My portfolio is web applications, mobile projects, full-stack systems, UI/UX work and graphic design.',
+    description: 'I enjoy working across both development and design, from planning interfaces and building reusable frontend components to connecting APIs, managing application data, and polishing the final user experience. My portfolio is web applications, mobile projects, full-stack systems, UI/UX work and graphic design.',
     highlights: [
         'Frontend and full-stack development',
         'Flutter mobile development',
